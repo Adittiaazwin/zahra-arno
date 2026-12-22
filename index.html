@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Ibu Tercinta ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ffe0ec,#fff1f5,#f8d9eb);
+  color: #713b55;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 8s linear infinite;
+  opacity: .6;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: auto;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 9px 20px;
+  border-radius: 30px;
+  background: #ffffffa8;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #bd668b;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(42px,10vw,72px);
+  line-height: 1.15;
+  color: #a74770;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-top: 15px;
+  color: #946078;
+  line-height: 1.8;
+}
+
+.flower {
+  font-size: 65px;
+  margin: 25px 0;
+  animation: bloom 3s ease-in-out infinite;
+}
+
+@keyframes bloom {
+  50% { transform: scale(1.15) rotate(8deg); }
+}
+
+.photo {
+  width: 220px;
+  height: 260px;
+  margin: 25px auto;
+  border: 8px solid white;
+  border-radius: 110px 110px 25px 25px;
+  box-shadow: 0 15px 35px #c77d9b50;
+  overflow: hidden;
+  background: linear-gradient(145deg,#f8bfd4,#fce6ee);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #a74770;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card {
+  background: #ffffffb8;
+  border: 1px solid white;
+  border-radius: 25px;
+  padding: 30px 23px;
+  margin: 30px 0;
+  box-shadow: 0 15px 40px #b56d8b20;
+  backdrop-filter: blur(12px);
+  text-align: left;
+}
+
+.card h2 {
+  font-family: 'Playfair Display',serif;
+  text-align: center;
+  font-size: 27px;
+  color: #a74770;
+  margin-bottom: 20px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 2;
+  color: #80546a;
+  margin-bottom: 12px;
+}
+
+.signature {
+  font-family: 'Playfair Display',serif;
+  font-size: 24px;
+  text-align: right;
+  color: #bc6489;
+  margin-top: 20px;
+}
+
+button {
+  border: none;
+  padding: 15px 27px;
+  background: linear-gradient(135deg,#d76c9c,#ad4778);
+  color: white;
+  border-radius: 35px;
+  font-family: 'Poppins',sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px #b34e7c40;
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(20px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+footer {
+  margin: 45px 0 15px;
+  font-size: 12px;
+  color: #a76b86;
+  line-height: 2;
+}
+
+.music {
+  margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="badge">A LITTLE SURPRISE FOR YOU ♡</div>
+
+  <div class="flower">🌷</div>
+
+  <h1>Happy<br>Mother's Day</h1>
+
+  <p class="subtitle">
+    Untuk perempuan terhebat dalam hidupku,<br>
+    seseorang yang cintanya tidak pernah mengenal batas.
+  </p>
+
+  <div class="photo">
+    <img src="foto-ibu.jpg" alt="Foto Ibu"
+    onerror="this.style.display='none';">
+    <span id="placeholder">Your Beautiful Mom ❤️</span>
+  </div>
+
+  <div class="card">
+    <h2>Dear, Ibu ❤️</h2>
+
+    <p>
+      Bu, mungkin aku bukan anak yang selalu bisa
+      mengungkapkan rasa sayang melalui kata-kata.
+      Bahkan terkadang aku terlalu sibuk dengan
+      duniaku sendiri sampai lupa betapa berharganya
+      kehadiran Ibu.
+    </p>
+
+    <p>
+      Terima kasih sudah menjadi rumah tempatku pulang,
+      menjadi orang yang selalu mendoakanku diam-diam,
+      dan menjadi alasan aku terus berusaha menjadi
+      seseorang yang lebih baik.
+    </p>
+
+    <p>
+      Aku tahu, tidak semua perjuangan Ibu bisa aku
+      balas. Tidak semua lelah Ibu bisa aku gantikan.
+      Tapi percayalah, suatu hari nanti aku ingin
+      membuat Ibu tersenyum bangga melihat anakmu ini.
+    </p>
+
+    <p>
+      Maaf untuk segala sikapku yang terkadang membuat
+      Ibu kecewa. Aku masih belajar menjadi anak yang
+      lebih baik.
+    </p>
+
+    <p>
+      Semoga Ibu selalu diberikan kesehatan,
+      umur panjang, kebahagiaan, dan kesempatan
+      untuk melihat semua impian anakmu terwujud.
+    </p>
+
+    <div class="signature">
+      With all my love,<br>
+      Anakmu ❤️
+    </div>
+  </div>
+
+  <button onclick="showSurprise()">
+    Klik untuk kejutan kecil 💌
+  </button>
+
+  <div id="surprise">
+    <div style="font-size:45px">💐</div>
+    <h2 style="font-family:'Playfair Display';margin:15px 0;color:#ad4778">
+      I Love You, Bu!
+    </h2>
+    <p style="line-height:2;font-size:14px">
+      Tidak ada gelar yang lebih indah di dunia ini
+      selain menjadi anak dari seorang ibu sepertimu.
+      <br><br>
+      <b>Terima kasih sudah menjadi IBU terbaikku. ❤️</b>
+    </p>
+  </div>
+
+  <div class="music">
+    <button onclick="toggleMusic()" id="musicBtn">
+      🎵 Putar Musik
+    </button>
+  </div>
+
+  <footer>
+    Made with ❤️ and endless love<br>
+    Specially for the most beautiful woman in my life.
+    <br><br>
+    © 2026 — A little gift from your child.
+  </footer>
+
+</div>
+
+<audio id="music" loop>
+  <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function showSurprise() {
+  const box = document.getElementById('surprise');
+  box.style.display = 'block';
+  box.scrollIntoView({behavior:'smooth',block:'center'});
+
+  for(let i=0;i<25;i++){
+    let heart = document.createElement('div');
+    heart.innerHTML = ['❤️','💗','🌸','✨'][Math.floor(Math.random()*4)];
+    heart.style.position='fixed';
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.top='80vh';
+    heart.style.fontSize='25px';
+    heart.style.zIndex='10';
+    heart.style.pointerEvents='none';
+    document.body.appendChild(heart);
+
+    heart.animate([
+      {transform:'translateY(0)',opacity:1},
+      {transform:'translateY(-80vh)',opacity:0}
+    ],{duration:3000});
+
+    setTimeout(()=>heart.remove(),3000);
+  }
+}
+
+function toggleMusic(){
+  const music=document.getElementById('music');
+  const btn=document.getElementById('musicBtn');
+
+  if(music.paused){
+    music.play().then(()=>{
+      btn.innerHTML='⏸ Jeda Musik';
+    }).catch(()=>{
+      alert('Pastikan file musik.mp3 sudah tersedia.');
+    });
+  } else {
+    music.pause();
+    btn.innerHTML='🎵 Putar Musik';
+  }
+}
+
+// Floating hearts
+setInterval(()=>{
+  let heart=document.createElement('div');
+  heart.className='heart';
+  heart.innerHTML=['♡','💗','🌸','💕'][Math.floor(Math.random()*4)];
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.fontSize=(15+Math.random()*20)+'px';
+  heart.style.animationDuration=(5+Math.random()*5)+'s';
+  document.body.appendChild(heart);
+
+  setTimeout(()=>heart.remove(),10000);
+},700);
+
+// Photo placeholder
+const img=document.querySelector('.photo img');
+img.onload=()=>document.getElementById('placeholder').style.display='none';
+</script>
+
+</body>
+</html>
